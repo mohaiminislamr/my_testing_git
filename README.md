@@ -1,1 +1,1 @@
-This is my frist git testing prpject
+This is my frist git testing project
